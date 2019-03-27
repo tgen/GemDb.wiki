@@ -14,5 +14,5 @@
 | orphanet | https://www.orpha.net | orphanet.txt |
 | GeneCards | https://www.genecards.org/ | genecards.txt |
 | Comparitive Toxicogenomics Database | http://ctdbase.org/ | CTD_genes_diseases.tsv |
-| Gene Ontology | http://geneontology.org/ |  | 
+| Gene Ontology | http://geneontology.org/ | go_ontology.txt | 
 | ISCA | http://dbsearch.clinicalgenome.org/search/ | isca.txt |
