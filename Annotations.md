@@ -3,7 +3,7 @@
 | dbSNP | https://www.ncbi.nlm.nih.gov/snp | Build150.vcf |
 | ClinVar | https://www.ncbi.nlm.nih.gov/clinvar/ | clinvar_20170705.vcf |
 | |  | common_and_clinical_20170705.vcf |
-| 1000 genomes | http://www.internationalgenome.org/data/, Phase 3 calls | KG3.head.mPASS.vc |     
+| 1000 genomes | http://www.internationalgenome.org/data/ | KG3.head.mPASS.vc |     
 | gnomAD | https://gnomad.broadinstitute.org/ | gnomad.exomes.r2.0.1.sites.vcf |
 | COSMIC | https://cancer.sanger.ac.uk/cosmic | CosmicCodingMuts.vcf (v. 82) |
 |  |  | CosmicNonCodingVariants.vcf (v. 82) |
