@@ -15,3 +15,5 @@ Otherwise follow these steps to manually create the folders and copy over your f
 		
 4. You're done!  From here the database scripts will pickup these files and place them thru a set of filters (see 'Filtering' section below) before inserting the PASS/LowQC variants into the database.   
 
+
+For report viewing go here : http://leeloo.tgen.org:8080/portal/login.html
