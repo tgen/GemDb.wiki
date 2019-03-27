@@ -5,7 +5,7 @@
 | ------------- | ------------- | ------------- |
 | dbSNP | dbsnp Build 150 | Build150.vcf |
 | ClinVar | clinvar 20170705 | clinvar_20170705.vcf |
-| ClinVar | common and clinical 20170705 | common_and_clinical_20170705.vcf |
+| | common and clinical 20170705 | common_and_clinical_20170705.vcf |
 | 1000 genomes | 1000 genomes Phase 3 calls | KG3.head.mPASS.vc |     
 | gnomAD | gnomad exomes 2.0.1 | gnomad.exomes.r2.0.1.sites.vcf |
 | COSMIC | v82 | CosmicCodingMuts.vcf |
