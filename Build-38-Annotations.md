@@ -13,7 +13,7 @@
 |  |  SIFT4G 2.4 | |
 |  |  GERP++ | |
 |  |  CADD v1.4 | |
-|  |  [[ dbnsfp 4.0 resources ]] | |
+|  |  Full list of [[ dbnsfp 4.0 resources ]] | |
 | Gene Only files |  |  |
 | [UniProt](https://www.uniprot.org/downloads) | uniprot_sprot.xml | 2019 |
 | [Orphanet](https://www.orpha.net) | orphanet.txt | |
