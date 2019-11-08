@@ -7,13 +7,13 @@
 | [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 87) | 2018 |
 |  |  CosmicNonCodingVariants.vcf (v. 87) | |
 | [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.0_academic | May 2019 |
-|  |  | gnomAD v2.1 | 
-|  |  | ExAC v0.3 |
-|  |  | FATHMM v2.3 |
-|  |  | SIFT4G 2.4 |
-|  |  | GERP++ |
-|  |  | CADD v1.4 |
-|  |  | etc... |
+|  |  gnomAD v2.1 || 
+|  |  ExAC v0.3 ||
+|  |  FATHMM v2.3 ||
+|  |  SIFT4G 2.4 ||
+|  |  GERP++ ||
+|  |  CADD v1.4 ||
+|  |  etc... ||
 | Gene Only files |  |  |
 | [UniProt](https://www.uniprot.org/downloads) | uniprot_sprot.xml | 2019 |
 | [Orphanet](https://www.orpha.net) | orphanet.txt | |
