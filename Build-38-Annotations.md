@@ -6,7 +6,7 @@
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
 | [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 87) | 2018 |
 |  |  | CosmicNonCodingVariants.vcf (v. 87) |
-| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) | " dbNSFP4.0_academic" | May 2019 |
+| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.0_academic | May 2019 |
 |  |  | Includes gnomAD, GERP++, CADD, SIFT, Polyphen, etc.. |
 | Gene Only files |  |  |
 | [UniProt](https://www.uniprot.org/downloads) | uniprot_sprot.xml | |
