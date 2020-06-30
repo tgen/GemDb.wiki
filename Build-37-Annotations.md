@@ -2,8 +2,8 @@
 | Name  | Website | Filename |
 | ------------- | ------------- | ------------- |
 | dbSNP | https://www.ncbi.nlm.nih.gov/snp | Build150.vcf |
-| ClinVar | https://www.ncbi.nlm.nih.gov/clinvar/ | clinvar_20170705.vcf |
-| |  | common_and_clinical_20170705.vcf |
+| ClinVar | https://www.ncbi.nlm.nih.gov/clinvar/ | clinvar_2020-06-02.vcf |
+| |  | common_and_clinical_2020-06-02.vcf |
 | 1000 genomes | http://www.internationalgenome.org/data/ | KG3.head.mPASS.vc |     
 | gnomAD | https://gnomad.broadinstitute.org/ | gnomad.exomes.r2.0.1.sites.vcf |
 | COSMIC | https://cancer.sanger.ac.uk/cosmic | CosmicCodingMuts.vcf (v. 82) |
