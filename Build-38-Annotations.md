@@ -1,4 +1,4 @@
-### 2018
+### 
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
 | [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 151 All_20180418.vcf.gz  | April 2018 |
