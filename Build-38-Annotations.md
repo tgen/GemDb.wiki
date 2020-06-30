@@ -1,11 +1,11 @@
 ### 2018
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
-| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | 20180418.vcf | April 2018 |
-| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | clinvar_20191021.vcf | October 2019 |
+| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 151 All_20180418.vcf.gz  | April 2018 |
+| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | ClinVarFullRelease_2020-06.xml.gz  | June 2020 |
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
-| [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 87) | 2018 |
-|  |  CosmicNonCodingVariants.vcf (v. 87) | |
+| [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 91) | April 2020 |
+|  |  CosmicNonCodingVariants.vcf (v. 91) | |
 | [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.0_academic | May 2019 |
 |  |  gnomAD v2.1 | | 
 |  |  ExAC v0.3 | |
