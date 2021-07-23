@@ -3,19 +3,19 @@ In process of adding dbnsfp4.2 which includes latest gnomad, clinvar, etc...
 ### 
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
-| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 151 All_20180418.vcf.gz  | April 2018 |
+| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 151 All_20180418.vcf.gz  | 2020 |
 | [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | ClinVarFullRelease_2020-06.xml.gz  | June 2020 |
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
 | [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 91) | April 2020 |
 |  |  CosmicNonCodingVariants.vcf (v. 91) | |
-| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.0_academic | May 2019 |
-|  |  gnomAD v2.1 | | 
+| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.1_academic | 2020 |
+|  |  gnomAD v3.0 | | 
 |  |  ExAC v0.3 | |
 |  |  FATHMM v2.3 | |
 |  |  SIFT4G 2.4 | |
 |  |  GERP++ | |
 |  |  CADD v1.4 | |
-|  |  Full list of [[ dbnsfp 4.0 resources ]] | |
+|  |  Full list of [[ dbnsfp 4.1 resources ]] | |
 | Gene Only files |  |  |
 | [UniProt](https://www.uniprot.org/downloads) | uniprot_sprot.xml | 2019 |
 | [Orphanet](https://www.orpha.net) | orphanet.txt | |
