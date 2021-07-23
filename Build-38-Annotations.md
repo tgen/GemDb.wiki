@@ -15,7 +15,7 @@ In process of adding dbnsfp4.2 which includes latest gnomad, clinvar, etc...
 |  |  SIFT4G 2.4 | |
 |  |  GERP++ | |
 |  |  CADD v1.4 | |
-|  |  Full list of [[ dbnsfp 4.1 resources ]] | |
+|  |  Full list of [[ dbnsfp 4.0 resources ]] | |
 | Gene Only files |  |  |
 | [UniProt](https://www.uniprot.org/downloads) | uniprot_sprot.xml | 2019 |
 | [Orphanet](https://www.orpha.net) | orphanet.txt | |
