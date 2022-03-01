@@ -1,4 +1,4 @@
-In process of adding dbnsfp4.2 which includes latest gnomad, clinvar, etc...
+In process of adding dbnsfp4.3
 
 ### 
 | Name  | Filename | Date |
@@ -8,7 +8,7 @@ In process of adding dbnsfp4.2 which includes latest gnomad, clinvar, etc...
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
 | [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 91) | April 2020 |
 |  |  CosmicNonCodingVariants.vcf (v. 91) | |
-| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.1_academic | 2020 |
+| [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.2_academic | 2021 |
 |  |  gnomAD v3.0 | | 
 |  |  ExAC v0.3 | |
 |  |  FATHMM v2.3 | |
