@@ -1,4 +1,4 @@
-### 2018
+###
 | Name  | Website | Filename |
 | ------------- | ------------- | ------------- |
 | dbSNP | https://www.ncbi.nlm.nih.gov/snp | Build150.vcf |
