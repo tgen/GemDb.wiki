@@ -3,10 +3,10 @@ In process of adding dbnsfp4.3
 ### 
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
-| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 151 All_20180418.vcf.gz  | 2020 |
-| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | ClinVarFullRelease_2020-06.xml.gz  | June 2020 |
+| [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 157  | 2021 |
+| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) |  June 2021 |
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
-| [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf (v. 91) | April 2020 |
+| [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf | April 2021 |
 |  |  CosmicNonCodingVariants.vcf (v. 91) | |
 | [dbNSFP](https://sites.google.com/site/jpopgen/dbNSFP) |  dbNSFP4.2_academic | 2021 |
 |  |  gnomAD v3.0 | | 
