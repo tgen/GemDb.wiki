@@ -1,5 +1,7 @@
 In process of adding dbnsfp4.3
 
+[Annotation fields](https://docs.google.com/spreadsheets/d/1eoXUy3ab_LKTVsY9-ifT7eEDCPfpu_mreNxt_tIZvAE/edit#gid=1628148515) 
+
 ### 
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
