@@ -6,7 +6,7 @@ In process of adding dbnsfp4.3 - May 2022
 | Name  | Filename | Date |
 | ------------- | ------------- | ------------- |
 | [dbSNP](https://www.ncbi.nlm.nih.gov/snp) | Build 157  | 2021 |
-| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) |  June 2021 |
+| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) |  May 2023 |
 | [1000 genomes](http://www.internationalgenome.org/data/) | KG3.head.mPASS.vcf |
 | [Cosmic](https://cancer.sanger.ac.uk/cosmic) | CosmicCodingMuts.vcf | April 2021 |
 |  |  CosmicNonCodingVariants.vcf (v. 91) | |
